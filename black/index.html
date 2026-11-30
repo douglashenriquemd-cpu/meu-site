@@ -1447,6 +1447,22 @@ function waNoHorario(agora){
   setInterval(atualizar, 60000);
 })();
 
+/* WhatsApp: cada visitante recebe uma das duas mensagens, meio a meio.
+   A mesma pessoa sempre vê a mesma (fica guardada no navegador dela) */
+(function(){
+  var MSGS = [
+    'Olá! Estou no site da Black Friday do SOS Método e gostaria de mais informações.',
+    'Quero conhecer mais sobre o treinamento de higienização de estofados.'
+  ];
+  var i = null;
+  try{ i = localStorage.getItem('sosWaMsg'); }catch(e){}
+  if(i !== '0' && i !== '1'){
+    i = String(Math.random() < 0.5 ? 0 : 1);
+    try{ localStorage.setItem('sosWaMsg', i); }catch(e){}
+  }
+  document.getElementById('waBtn').href = 'https://wa.me/5564996106649?text=' + encodeURIComponent(MSGS[+i]);
+})();
+
 /* WhatsApp: conta o clique no Pixel */
 document.getElementById('waBtn').addEventListener('click', function(){
   if(window.fbq) fbq('track', 'Contact');
