@@ -72,8 +72,12 @@ section.col{padding:56px 20px}
 .offer{background:var(--paper);color:var(--ink);padding:20px 18px 14px;border-top:6px solid var(--red)}
 .offer .label{color:var(--red);text-align:center}
 .prices{margin:12px 0 14px;text-align:center}
-.was{font:500 17px/1.2 var(--sans);color:var(--mute-paper)}
-.was s{text-decoration-color:var(--red);text-decoration-thickness:2px}
+.was{font:600 15px/1.2 var(--sans);color:var(--mute-paper);text-transform:uppercase;letter-spacing:.06em}
+.was s{display:block;margin:2px 0 4px;font:800 40px/1 var(--sans);font-stretch:75%;letter-spacing:-.01em;color:var(--mute-paper);text-decoration:none;position:relative;width:max-content;margin-inline:auto}
+.was s::after{content:'';position:absolute;left:-6px;right:-6px;top:50%;height:4px;background:var(--red);transform:rotate(-8deg);border-radius:2px}
+.was em{font-style:normal;font-weight:600}
+.save{display:inline-block;margin-top:10px;padding:6px 12px;border-radius:3px;background:var(--ink);color:#fff;font:800 14px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.save b{color:var(--gold)}
 .price{font:800 82px/.92 var(--sans);font-stretch:75%;letter-spacing:-.02em;white-space:nowrap}
 .price small{font-size:34px;letter-spacing:0;margin-right:5px;vertical-align:.62em}
 .install{font:600 15px/1.2 var(--sans);margin-top:3px}
@@ -204,9 +208,10 @@ footer{border-top:1px solid var(--rule);padding:18px 20px;text-align:center;font
       <div class="pass"><span class="seal">★</span><div><small>Credencial</small><b>Aluno SOS Método</b></div><span class="ok">Liberado</span></div>
       <div class="label">Oferta de Natal para aluno</div>
       <div class="prices">
-        <div class="was">De <s>R$ 197,90</s> por</div>
+        <div class="was">De <s>R$ 197,90</s><em>Por apenas</em></div>
         <div class="price"><small>R$</small>79,90</div>
         <div class="install">ou 12x de R$ 8,26</div>
+        <div class="save">Você economiza <b>R$ 118</b></div>
       </div>
       <ul class="inc">
         <li>Atração de clientes no tráfego pago e no orgânico</li>
@@ -303,9 +308,10 @@ footer{border-top:1px solid var(--rule);padding:18px 20px;text-align:center;font
       <div class="pass"><span class="seal">★</span><div><small>Credencial</small><b>Aluno SOS Método</b></div><span class="ok">Liberado</span></div>
       <div class="label">Última chamada · aluno</div>
       <div class="prices">
-        <div class="was">De <s>R$ 197,90</s> por</div>
+        <div class="was">De <s>R$ 197,90</s><em>Por apenas</em></div>
         <div class="price"><small>R$</small>79,90</div>
         <div class="install">ou 12x de R$ 8,26</div>
+        <div class="save">Você economiza <b>R$ 118</b></div>
       </div>
       <a class="buy" data-buy href="#">Quero meu Arsenal de aluno</a>
       <div class="warn">Esse preço pode sair do ar a qualquer momento</div>
@@ -318,7 +324,7 @@ footer{border-top:1px solid var(--rule);padding:18px 20px;text-align:center;font
 
 <div class="sticky" id="sticky">
   <div>
-    <p>Oferta de aluno<b>R$ 79,90</b></p>
+    <p><s style="text-decoration-color:var(--red-hi)">De R$ 197,90</s><b>R$ 79,90</b></p>
     <a class="buy" data-buy href="#">Quero o meu</a>
   </div>
 </div>
