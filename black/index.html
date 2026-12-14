@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Black Friday SOS Método — Impermeabilização de bônus + 2 anos de suporte</title>
-<meta name="description" content="Black Friday do SOS Método: o método completo de higienização de estofados com o Curso de Impermeabilização de bônus, suporte individual estendido para 2 anos e R$ 100 de desconto.">
+<title>Oferta de Natal SOS Método — Impermeabilização de bônus + 2 anos de suporte</title>
+<meta name="description" content="Oferta de Natal do SOS Método: o método completo de higienização de estofados com o Curso de Impermeabilização de bônus, suporte individual estendido para 2 anos e R$ 100 de desconto.">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -24,8 +24,8 @@ src="https://www.facebook.com/tr?id=424747819483688&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="hero-mobile.jpg" media="(max-width:768px)" fetchpriority="high">
-<link rel="preload" as="image" href="hero-desktop.jpg" media="(min-width:1200px)" fetchpriority="high">
+<link rel="preload" as="image" href="hero-natal-mobile.jpg" media="(max-width:768px)" fetchpriority="high">
+<link rel="preload" as="image" href="hero-natal-desktop.jpg" media="(min-width:1200px)" fetchpriority="high">
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap"></noscript>
 <style>
@@ -481,7 +481,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
     min-height:0;
     display:block;
     padding:0 0 64px;
-    background:var(--void) url('hero-mobile.jpg') no-repeat top center;
+    background:var(--void) url('hero-natal-mobile.jpg') no-repeat top center;
     background-size:100% auto;
   }
   #hero::before,.hero-sweep,.hero-sweep-line{display:none}
@@ -578,9 +578,44 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
 @keyframes buyPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,176,32,.55)}50%{box-shadow:0 0 0 14px rgba(255,176,32,0)}}
 @media (prefers-reduced-motion: reduce){#comprar,.drop{animation:none}}
 
-/* HERO COMPUTADOR — foto do Rhayner com letreiro Black Friday à direita, texto na parte escura à esquerda */
+/* (fim da pele Black) */
+
+/* ═══════════════════════════════════════
+   PELE DE NATAL (vem por cima da pele Black)
+═══════════════════════════════════════ */
+#topbar{background:linear-gradient(90deg,#4a070c,#8c1119 50%,#4a070c);border-bottom:1px solid rgba(255,201,64,.45);margin-bottom:0}
+#topbar .bf{color:#ffd46b}
+#topbar .pulso{background:#ffd46b;box-shadow:0 0 0 0 rgba(255,212,107,.6)}
+#topbar .garland{position:absolute;left:0;right:0;bottom:-21px;height:22px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='22'%3E%3Cpath d='M0 3 Q18 12 36 3 T72 3' fill='none' stroke='%23324034' stroke-width='1.6'/%3E%3Crect x='10' y='6.5' width='4' height='3' fill='%23596a5c'/%3E%3Cellipse cx='12' cy='13' rx='4' ry='5.5' fill='%23ff3b3b'/%3E%3Crect x='34' y='9.5' width='4' height='3' fill='%23596a5c'/%3E%3Cellipse cx='36' cy='16' rx='4' ry='5.5' fill='%23ffc940'/%3E%3Crect x='58' y='6.5' width='4' height='3' fill='%23596a5c'/%3E%3Cellipse cx='60' cy='13' rx='4' ry='5.5' fill='%2329c46a'/%3E%3C/svg%3E") repeat-x 0 0}
+#topbar .garland::before,#topbar .garland span{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='22'%3E%3Cdefs%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='2.4'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b)'%3E%3Ccircle cx='12' cy='13' r='6' fill='%23ff6b6b'/%3E%3Ccircle cx='60' cy='13' r='6' fill='%235cff9d'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0;animation:pisca 1.6s ease-in-out infinite}
+#topbar .garland span{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='22'%3E%3Cdefs%3E%3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='2.4'/%3E%3C/filter%3E%3C/defs%3E%3Ccircle cx='36' cy='16' r='6' fill='%23ffe27a' filter='url(%23b)'/%3E%3C/svg%3E");animation-delay:.8s}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.15}}
+#neve{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden}
+#neve i{position:absolute;top:-24px;font-style:normal;color:#fff;opacity:.55;text-shadow:0 0 6px rgba(255,255,255,.6);animation:neve linear infinite}
+@keyframes neve{to{transform:translate(var(--dx),110vh) rotate(200deg)}}
+.bf-stamp .bf-word{color:#fff;background:linear-gradient(135deg,#b3121b,#e0313a 50%,#8c1119);box-shadow:0 10px 40px -10px rgba(224,49,58,.6)}
+.sb-tag,.novo{background:#d4252f;color:#fff}
+.oferta-box-header .bf-mini{background:#d4252f;color:#fff}
+.bf-chip{border-color:rgba(212,37,47,.5);background:rgba(212,37,47,.10)}
+#sonablack{border-top-color:rgba(212,37,47,.45)}
+#sonablack::before{background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(212,37,47,.16),transparent 70%)}
+.enfeites{display:flex;justify-content:center;gap:26px;margin:-34px auto 26px;height:70px}
+.enfeites i{position:relative;width:2px;background:linear-gradient(#ffd46b,rgba(255,212,107,.4));height:34px;transform-origin:top center;animation:balanca 3.2s ease-in-out infinite}
+.enfeites i::after{content:'';position:absolute;left:50%;top:100%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb3b3,#d4252f 55%,#6e0a0f);box-shadow:0 0 16px rgba(212,37,47,.55)}
+.enfeites i::before{content:'';position:absolute;left:50%;top:calc(100% - 3px);width:8px;height:5px;margin-left:-4px;background:#d9b45a;border-radius:2px;z-index:1}
+.enfeites i:nth-child(2){height:50px;animation-delay:-.8s}
+.enfeites i:nth-child(2)::after{background:radial-gradient(circle at 35% 30%,#fff1b8,#ffc940 55%,#a87a1c);box-shadow:0 0 16px rgba(255,201,64,.55)}
+.enfeites i:nth-child(3){height:26px;animation-delay:-1.6s}
+.enfeites i:nth-child(3)::after{width:28px;height:28px;margin-left:-14px;background:radial-gradient(circle at 35% 30%,#b8ffd3,#1f9d55 55%,#0c4a26);box-shadow:0 0 16px rgba(31,157,85,.55)}
+.enfeites i:nth-child(4){height:44px;animation-delay:-2.2s}
+.enfeites i:nth-child(5){height:30px;animation-delay:-.4s}
+.enfeites i:nth-child(5)::after{background:radial-gradient(circle at 35% 30%,#fff1b8,#ffc940 55%,#a87a1c)}
+@keyframes balanca{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-4deg)}}
+@media (prefers-reduced-motion:reduce){#topbar .garland::before,#topbar .garland span,.enfeites i{animation:none}}
+
+/* HERO COMPUTADOR — foto do Rhayner com letreiro de Natal à direita, texto na parte escura à esquerda */
 @media(min-width:1200px){
-  #hero{background:linear-gradient(90deg,rgba(5,7,11,.92) 0%,rgba(5,7,11,.6) 32%,rgba(5,7,11,0) 52%),var(--void) url('hero-desktop.jpg') no-repeat right center;background-size:auto,cover}
+  #hero{background:linear-gradient(90deg,rgba(5,7,11,.92) 0%,rgba(5,7,11,.6) 32%,rgba(5,7,11,0) 52%),var(--void) url('hero-natal-desktop.jpg') no-repeat right center;background-size:auto,cover}
   #hero::before{background:linear-gradient(180deg,transparent 70%,var(--void) 100%)}
   .hero-sweep,.hero-sweep-line{display:none}
   .bf-stamp{display:none} /* a foto já traz o letreiro BLACK FRIDAY */
@@ -607,9 +642,10 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
 
 <!-- TOPBAR -->
 <div id="topbar">
-  <span class="bf">BLACK FRIDAY</span>
+  <span class="bf">🎄 OFERTA DE NATAL</span>
   <span class="alerta"><i class="pulso"></i><span>Esta oferta pode sair do ar <b>a qualquer momento</b></span></span>
   <span class="tag-off">R$ 100 OFF</span>
+  <div class="garland" aria-hidden="true"><span></span></div>
 </div>
 
 <main>
@@ -621,12 +657,12 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
     <div class="hero-grid">
       <div class="hero-left">
         <div class="bf-stamp">
-          <div class="bf-word"><span>BLACK FRIDAY</span></div>
+          <div class="bf-word"><span>OFERTA DE NATAL</span></div>
           <div class="bf-year">SOS Método<br>2026</div>
         </div>
         <h1 class="hero-headline">
           <span class="accent">Leva mais. Paga menos.</span>
-          Só nesta Black Friday.
+          Só neste Natal.
         </h1>
         <p class="hero-sub">
           Você leva o método completo de higienização <strong>+ o Curso de Impermeabilização de bônus</strong> e ainda ganha <strong>2 anos de suporte individual</strong> com o Rhayner e a equipe. Um sofá de 3 lugares já paga entre <strong>R$ 250 e R$ 450</strong> — e com a impermeabilização junto, você pode <strong>até triplicar o que fatura no mesmo cliente</strong>.
@@ -638,7 +674,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
         </div>
         <div class="hero-cta-wrap">
           <button class="btn" onclick="document.getElementById('comprar').scrollIntoView({behavior:'smooth',block:'center'})">
-            QUERO A OFERTA DA BLACK →
+            QUERO A OFERTA DE NATAL →
           </button>
           <div class="btn-sub">12x de R$ 20,47 · <span>Garantia de 7 dias</span></div>
         </div>
@@ -651,28 +687,29 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
 <section id="sonablack">
   <div class="wrap">
     <div class="sb-head reveal">
-      <div class="eyebrow gold" style="justify-content:center">O que muda na Black</div>
+      <div class="enfeites" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="eyebrow gold" style="justify-content:center">O que muda no Natal</div>
       <h2>Três coisas que você só leva comprando agora</h2>
-      <p>O SOS Método completo continua igual. A diferença é tudo o que vem junto enquanto a Black estiver no ar.</p>
+      <p>O SOS Método completo continua igual. A diferença é tudo o que vem junto enquanto a oferta de Natal estiver no ar.</p>
     </div>
     <div class="sb-grid">
       <div class="sb-card reveal">
-        <span class="sb-tag">SÓ NA BLACK</span>
+        <span class="sb-tag">SÓ NO NATAL</span>
         <div class="sb-big">+ R$ 197,90</div>
         <h3>Curso de Impermeabilização de bônus</h3>
         <p>Você higieniza o sofá e já sai de lá vendendo a proteção dele. É o mesmo cliente, na mesma visita, pagando até <strong>3x mais</strong>.</p>
       </div>
       <div class="sb-card reveal">
-        <span class="sb-tag">SÓ NA BLACK</span>
+        <span class="sb-tag">SÓ NO NATAL</span>
         <div class="sb-big"><s>1 ano</s>2 anos</div>
         <h3>Suporte individual em dobro</h3>
         <p>Atendimento direto com o Rhayner e a equipe por 2 anos — no lugar de 1. Tempo de sobra pra tirar dúvida do primeiro cliente até a empresa rodando.</p>
       </div>
       <div class="sb-card reveal">
-        <span class="sb-tag">SÓ NA BLACK</span>
+        <span class="sb-tag">SÓ NO NATAL</span>
         <div class="sb-big"><s>297,90</s>197,90</div>
         <h3>R$ 100 de desconto</h3>
-        <p>O pacote completo por R$ 197,90 à vista ou 12x de R$ 20,47. Quando a Black acabar, esse preço some junto com os bônus.</p>
+        <p>O pacote completo por R$ 197,90 à vista ou 12x de R$ 20,47. Quando o Natal acabar, esse preço some junto com os bônus.</p>
       </div>
     </div>
   </div>
@@ -688,7 +725,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
         <div class="imper-label">Tecido protegido</div>
       </div>
       <div class="imper-text reveal">
-        <div class="eyebrow gold">Bônus exclusivo da Black</div>
+        <div class="eyebrow gold">Bônus exclusivo de Natal</div>
         <h2>O mesmo cliente pode te pagar até <span style="color:var(--gold)">3x mais</span>.</h2>
         <p>Quem acabou de ver o sofá voltar a ficar limpo quer que ele <strong>continue assim</strong>. Aí você oferece a impermeabilização ali mesmo — e o atendimento que ia render uma higienização passa a render até o triplo, <strong>sem precisar de cliente novo</strong>.</p>
         <div class="x3">
@@ -707,7 +744,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
       <button class="btn gold" onclick="document.getElementById('comprar').scrollIntoView({behavior:'smooth',block:'center'})">
         QUERO O BÔNUS DE IMPERMEABILIZAÇÃO →
       </button>
-      <div class="btn-sub">Incluso só na oferta da Black</div>
+      <div class="btn-sub">Incluso só na oferta de Natal</div>
     </div>
   </div>
 </section>
@@ -905,7 +942,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
     </div>
     <div class="center reveal" style="margin-top:44px;max-width:380px;margin-inline:auto">
       <button class="btn" onclick="document.getElementById('comprar').scrollIntoView({behavior:'smooth',block:'center'})">
-        QUERO O SOS MÉTODO NA BLACK →
+        QUERO O SOS MÉTODO NO NATAL →
       </button>
       <div class="btn-sub">De <s>R$ 297,90</s> por 12x de R$ 20,47 · <span>ou R$ 197,90 à vista</span></div>
     </div>
@@ -980,13 +1017,13 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
 <section id="oferta">
   <div class="wrap">
     <div class="center reveal" style="margin-bottom:52px">
-      <div class="eyebrow gold" style="justify-content:center">Oferta Black Friday</div>
-      <h2>Tudo que você precisa pra começar — e o que só a Black dá</h2>
+      <div class="eyebrow gold" style="justify-content:center">Oferta de Natal</div>
+      <h2>Tudo que você precisa pra começar — e o que só o Natal dá</h2>
     </div>
     <div class="oferta-box reveal">
       <div class="oferta-box-header">
-        <div class="bf-mini">BLACK FRIDAY</div>
-        <h3>SOS Método — Pacote Completo + Bônus da Black</h3>
+        <div class="bf-mini">🎁 OFERTA DE NATAL</div>
+        <h3>SOS Método — Pacote Completo + Bônus de Natal</h3>
         <p>Acesso imediato após a compra</p>
       </div>
       <div class="bonus-list">
@@ -995,7 +1032,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
           <div><div class="price-old">R$ 297,90</div><div class="price-new">INCLUSO</div></div>
         </div>
         <div class="bonus-row destaque">
-          <span class="bonus-name"><span class="icon">💧</span> <span>Curso de Impermeabilização <span class="novo">NOVO NA BLACK</span></span></span>
+          <span class="bonus-name"><span class="icon">💧</span> <span>Curso de Impermeabilização <span class="novo">PRESENTE DE NATAL</span></span></span>
           <div><div class="price-old">R$ 197,90</div><div class="price-new">GRÁTIS</div></div>
         </div>
         <div class="bonus-row destaque">
@@ -1027,8 +1064,8 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
         <div class="ancora">De <s>R$ 297,90</s> por</div>
         <div class="preco-parcela"><sup>12x de R$</sup> 20,47</div>
         <div class="preco-avista" style="margin-bottom:6px">ou <strong>R$ 197,90 à vista</strong></div>
-        <div class="economia">VOCÊ ECONOMIZA R$ 100 NA BLACK</div>
-        <button class="btn gold" id="comprar">QUERO A OFERTA DA BLACK →</button>
+        <div class="economia">VOCÊ ECONOMIZA R$ 100 NO NATAL</div>
+        <button class="btn gold" id="comprar">QUERO A OFERTA DE NATAL →</button>
         <div class="btn-sub">Clique e seja redirecionado para o pagamento seguro</div>
         <div class="garantias">
           <div class="garantia-item"><span>🔒</span> Pagamento seguro</div>
@@ -1065,7 +1102,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
     </div>
     <div class="center reveal" style="max-width:500px;margin-inline:auto">
       <button class="btn" onclick="document.getElementById('comprar').scrollIntoView({behavior:'smooth',block:'center'})">
-        QUERO A OFERTA DA BLACK →
+        QUERO A OFERTA DE NATAL →
       </button>
       <div class="btn-sub">Impermeabilização + 2 anos de suporte · <span>Garantia de 7 dias</span></div>
     </div>
@@ -1094,7 +1131,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
     </div>
     <div class="faq-list reveal">
       <div class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">O que eu levo a mais comprando na Black? <span class="faq-arrow">▼</span></div>
+        <div class="faq-q" onclick="toggleFaq(this)">O que eu levo a mais comprando no Natal? <span class="faq-arrow">▼</span></div>
         <div class="faq-a"><p>Três coisas: o Curso de Impermeabilização de bônus, o suporte individual com o Rhayner e a equipe estendido de 1 para 2 anos, e R$ 100 de desconto — o pacote sai de R$ 297,90 por R$ 197,90 à vista ou 12x de R$ 20,47.</p></div>
       </div>
       <div class="faq-item">
@@ -1103,7 +1140,7 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Como funcionam os 2 anos de suporte? <span class="faq-arrow">▼</span></div>
-        <div class="faq-a"><p>Normalmente o suporte individual é de 1 ano. Comprando na Black, você tem 2 anos de atendimento direto com o Rhayner e a equipe pelo WhatsApp — pra tirar dúvida de técnica, de equipamento e de cliente.</p></div>
+        <div class="faq-a"><p>Normalmente o suporte individual é de 1 ano. Comprando na oferta de Natal, você tem 2 anos de atendimento direto com o Rhayner e a equipe pelo WhatsApp — pra tirar dúvida de técnica, de equipamento e de cliente.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Eu nunca trabalhei com isso. Consigo aprender? <span class="faq-arrow">▼</span></div>
@@ -1160,13 +1197,13 @@ footer{padding:40px 24px;text-align:center;border-top:1px solid var(--line);font
 <!-- BOTÃO FIXO FLUTUANTE -->
 <div id="floatCta">
   <button class="btn gold" onclick="window.open(buildCheckoutUrl(CHECKOUT), '_blank')">
-    QUERO A OFERTA DA BLACK →
+    QUERO A OFERTA DE NATAL →
   </button>
 </div>
 
 <!-- BOTÃO FLUTUANTE DO WHATSAPP (precisa ficar depois do #floatCta, o CSS usa ~) -->
 <div id="waFloat" hidden>
-  <a class="wa-btn" id="waBtn" href="https://wa.me/5564996106649?text=Ol%C3%A1!%20Estou%20no%20site%20da%20Black%20Friday%20do%20SOS%20M%C3%A9todo%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <a class="wa-btn" id="waBtn" href="https://wa.me/5564996106649?text=Ol%C3%A1!%20Estou%20no%20site%20da%20oferta%20de%20Natal%20do%20SOS%20M%C3%A9todo%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3C8.84 3 3 8.83 3 16c0 2.3.6 4.53 1.75 6.5L3 29l6.68-1.74A13 13 0 0 0 16.02 29C23.2 29 29 23.17 29 16S23.2 3 16.02 3zm0 23.8c-2 0-3.95-.54-5.65-1.56l-.4-.24-3.96 1.03 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.2 16c0-5.96 4.86-10.8 10.82-10.8 5.97 0 10.8 4.84 10.8 10.8 0 5.96-4.83 10.8-10.8 10.8zm5.93-8.09c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.17-.22.32-.84 1.05-1.03 1.27-.19.22-.38.24-.7.08-.33-.16-1.38-.51-2.62-1.62-.97-.86-1.62-1.93-1.81-2.26-.19-.32-.02-.5.14-.66.15-.15.33-.38.49-.57.16-.19.22-.32.33-.54.11-.22.05-.4-.03-.57-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.55-.73-.56h-.62c-.22 0-.57.08-.87.4-.3.33-1.14 1.12-1.14 2.72s1.17 3.15 1.33 3.37c.16.22 2.3 3.5 5.56 4.91.78.33 1.39.53 1.86.68.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.21-.62-.37z"/></svg>
     <span class="wa-dot"></span>
   </a>
@@ -1451,7 +1488,7 @@ function waNoHorario(agora){
    A mesma pessoa sempre vê a mesma (fica guardada no navegador dela) */
 (function(){
   var MSGS = [
-    'Olá! Estou no site da Black Friday do SOS Método e gostaria de mais informações.',
+    'Olá! Estou no site da oferta de Natal do SOS Método e gostaria de mais informações.',
     'Olá! Quero atendimento sobre o curso de higienização de estofados.'
   ];
   var i = null;
@@ -1467,6 +1504,19 @@ function waNoHorario(agora){
 document.getElementById('waBtn').addEventListener('click', function(){
   if(window.fbq) fbq('track', 'Contact');
 });
+</script>
+<div id="neve" aria-hidden="true"></div>
+<script>
+/* Neve leve: poucos flocos, some se a pessoa pediu menos movimento */
+(function(){
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var box = document.getElementById('neve'), n = window.innerWidth < 700 ? 14 : 26, html = '';
+  for(var i=0;i<n;i++){
+    var size = 6 + Math.random()*9, dur = 9 + Math.random()*10, delay = -Math.random()*dur, left = Math.random()*100, dx = (Math.random()*60-30).toFixed(0);
+    html += '<i style="left:'+left.toFixed(1)+'%;font-size:'+size.toFixed(0)+'px;animation-duration:'+dur.toFixed(1)+'s;animation-delay:'+delay.toFixed(1)+'s;--dx:'+dx+'px">❄</i>';
+  }
+  box.innerHTML = html;
+})();
 </script>
 </body>
 </html>
